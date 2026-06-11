@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: mart_player_season
+    columns:
+      - name: player_id
+        tests:
+          - not_null
+
+  - name: mart_shot_zones
+    columns:
+      - name: conversion_pct
+        tests:
+          - not_null
+
+  - name: mart_venue_advantage
+    columns:
+      - name: advantage_class
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['strong', 'moderate', 'weak']
+
+  - name: mart_team_trajectory
+    columns:
+      - name: trajectory
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['rising_strong', 'rising_mild', 'stable',
+                         'falling_mild', 'falling_strong']

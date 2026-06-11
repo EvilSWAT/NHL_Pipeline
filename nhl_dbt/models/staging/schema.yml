@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: stg_game
+    columns:
+      - name: game_id
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_game_plays
+    columns:
+      - name: play_id
+        tests:
+          - not_null
+
+  - name: stg_game_skater_stats
+    columns:
+      - name: player_id
+        tests:
+          - not_null
+      - name: game_id
+        tests:
+          - not_null
+
+  - name: stg_player_info
+    columns:
+      - name: player_id
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_team_info
+    columns:
+      - name: team_id
+        tests:
+          - unique
+          - not_null
