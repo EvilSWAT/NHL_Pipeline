@@ -1,0 +1,4 @@
+data_source nhl_duckdb:
+  type: duckdb
+  path: C:\Users\EvilSWAT\NHL_Pipeline\nhl_raw.duckdb
+  schema: main_staging
