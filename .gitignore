@@ -221,3 +221,8 @@ data/*.zip
 .venv/
 nhl_dbt/dev.duckdb
 *.duckdb
+
+/data/
+*.ddb
+.venv/
+__pycache__/
