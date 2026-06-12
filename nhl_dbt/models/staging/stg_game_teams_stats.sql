@@ -1,12 +1,21 @@
-SELECT
-    game_id::INTEGER                    AS game_id,
-    team_id::INTEGER                    AS team_id,
-    HoA::VARCHAR                        AS home_or_away,
-    won::BOOLEAN                        AS won,
-    goals::INTEGER                      AS goals,
-    shots::INTEGER                      AS shots,
-    pim::INTEGER                        AS penalty_minutes,
-    powerPlayOpportunities::INTEGER     AS pp_opportunities,
-    powerPlayGoals::INTEGER             AS pp_goals,
-    faceOffWinPercentage::FLOAT         AS faceoff_win_pct
-FROM {{ source('raw', 'raw_game_teams_stats') }}
+select
+    cast(game_id as bigint)                                    as game_id,
+    cast(team_id as bigint)                                    as team_id,
+    CASE WHEN
+        hoa = 'home' THEN true
+        ELSE false
+    END                                                                               as is_home,
+    CAST(won AS bool)                                                                 as won,
+    COALESCE(settled_in, 'REG')                                                       as settled_in,
+    CAST(goals AS integer)                                                            as goals,
+    CAST(shots AS integer)                                                            as shots,
+    CAST(hits AS integer)                                                             as hits,
+    CAST(pim AS integer)                                                              as pim,
+    CAST(powerPlayOpportunities AS integer)                                           as pp_opportunities,
+    CAST(powerPlayGoals AS integer)                                                   as pp_goals,
+    CAST(powerPlayGoals AS float) / NULLIF(CAST(powerPlayOpportunities AS float), 0) as pp_conversion_rate,
+    CAST(faceOffWinPercentage AS float)                                               as face_off_win_perc,
+    CAST(giveaways AS integer)                                                        as giveaways,
+    CAST(takeaways AS integer)                                                        as takeaways,
+    CAST(startRinkSide AS varchar)                                                    as start_rink_side
+from {{ source('raw', 'game_teams_stats') }}

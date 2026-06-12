@@ -2,18 +2,13 @@ version: 2
 
 sources:
   - name: raw
-    schema: main
+    schema: raw
+
     tables:
-      - name: raw_game
-      - name: raw_game_plays
-      - name: raw_game_skater_stats
-      - name: raw_game_teams_stats
-      - name: raw_game_penalties
-      - name: raw_player_info
-      - name: raw_team_info
-      - name: raw_game_goals
-      - name: raw_game_goalie_stats
-      - name: raw_game_plays_players
-      - name: raw_game_officials
-      - name: raw_game_scratches
-      - name: raw_game_shifts
+      - name: game
+      - name: game_plays
+      - name: game_skater_stats
+      - name: game_teams_stats
+      - name: game_penalties
+      - name: player_info
+      - name: team_info

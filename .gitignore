@@ -216,8 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-
-/data/
+data/*.csv
+data/*.zip
 .venv/
-__pycache__/
-*.ddb
+nhl_dbt/dev.duckdb
+*.duckdb

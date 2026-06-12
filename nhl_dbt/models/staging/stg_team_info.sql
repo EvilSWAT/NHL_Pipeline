@@ -1,8 +1,7 @@
-SELECT
-    team_id::INTEGER            AS team_id,
-    franchiseId::INTEGER        AS franchise_id,
-    shortName::VARCHAR          AS short_name,
-    teamName::VARCHAR           AS team_name,
-    abbreviation::VARCHAR       AS abbreviation,
-    link::VARCHAR               AS link
-FROM {{ source('raw', 'raw_team_info') }}
+select
+    cast(team_id as integer)                                    as team_id,
+    cast(franchiseId as integer)                                as franchise_id,
+    cast(shortName as varchar)                                  as city,
+    cast(teamName as varchar)                                   as team_name,
+    cast(abbreviation as varchar)                               as abbreviation
+    from {{ source('raw', 'team_info') }}

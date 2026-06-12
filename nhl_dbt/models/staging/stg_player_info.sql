@@ -1,11 +1,13 @@
 SELECT
-    player_id::INTEGER          AS player_id,
-    firstName::VARCHAR          AS first_name,
-    lastName::VARCHAR           AS last_name,
-    nationality::VARCHAR        AS nationality,
-    birthCity::VARCHAR          AS birth_city,
-    primaryPosition::VARCHAR    AS position,
-    birthDate::DATE             AS birth_date,
-    height_cm::FLOAT             AS height_cm,
-    weight::INTEGER             AS weight_lbs
-FROM {{ source('raw', 'raw_player_info') }}
+    CAST(player_id AS bigint)                                   AS player_id,
+    firstName                                                   AS first_name,
+    lastName                                                    AS last_name,
+    firstName || ' ' || lastName                                AS full_name,
+    nationality,
+    birthCity                                                   AS birth_city,
+    CAST(birthDate AS date)                                     AS birth_date,
+    primaryPosition                                             AS primary_position,
+    CAST(height_cm AS float)                                    AS height_cm,
+    ROUND(CAST(weight AS float)/2.205,1)                        AS weight_kg,
+    shootsCatches                                               AS shoots_catches
+FROM  {{ source('raw', 'player_info') }}
