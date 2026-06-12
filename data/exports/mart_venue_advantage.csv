@@ -1,0 +1,744 @@
+team_name,season,total_home_games,home_wins,home_losses,home_win_pct,advantage_class
+Coyotes,201702,41,16.0,25.0,39.02,weak
+Flames,201502,41,21.0,20.0,51.22,moderate
+Hurricanes,201602,41,23.0,18.0,56.1,moderate
+Predators,201702,41,28.0,13.0,68.29,strong
+Avalanche,201602,41,13.0,28.0,31.71,weak
+Sharks,201702,41,25.0,16.0,60.98,strong
+Senators,201502,41,21.0,20.0,51.22,moderate
+Flames,201603,2,0.0,2.0,0.0,weak
+Blues,201303,3,2.0,1.0,66.67,strong
+Red Wings,201403,3,1.0,2.0,33.33,weak
+Senators,201603,10,6.0,3.0,60.0,moderate
+Blues,201203,3,2.0,1.0,66.67,strong
+Penguins,201003,4,1.0,3.0,25.0,weak
+Red Wings,201902,37,12.0,25.0,32.43,weak
+Bruins,201902,35,22.0,13.0,62.86,strong
+Penguins,201402,41,23.0,18.0,56.1,moderate
+Panthers,201402,41,21.0,20.0,51.22,moderate
+Canucks,201202,24,15.0,9.0,62.5,strong
+Sabres,201002,41,21.0,20.0,51.22,moderate
+Stars,201002,41,22.0,19.0,53.66,moderate
+Blue Jackets,201002,41,17.0,24.0,41.46,weak
+Rangers,201002,41,20.0,21.0,48.78,weak
+Blues,201102,41,30.0,11.0,73.17,strong
+Sharks,200802,41,32.0,9.0,78.05,strong
+Predators,200802,41,24.0,17.0,58.54,moderate
+Coyotes,200802,41,23.0,18.0,56.1,moderate
+Rangers,200702,41,25.0,16.0,60.98,strong
+Sabres,200702,41,20.0,21.0,48.78,weak
+Blue Jackets,200702,41,20.0,21.0,48.78,weak
+Stars,200702,41,23.0,18.0,56.1,moderate
+Blues,200602,41,18.0,23.0,43.9,weak
+Kings,200202,41,19.0,20.0,46.34,weak
+Blues,200302,41,23.0,11.0,56.1,moderate
+Blues,200502,41,12.0,29.0,29.27,weak
+Wild,200002,41,14.0,17.0,34.15,weak
+Senators,200102,41,21.0,17.0,51.22,moderate
+Flames,200102,41,20.0,16.0,48.78,weak
+Senators,201802,41,18.0,23.0,43.9,weak
+Flames,201802,41,26.0,15.0,63.41,strong
+Penguins,201803,2,0.0,2.0,0.0,weak
+Golden Knights,201803,3,2.0,1.0,66.67,strong
+,201904,3,2.0,1.0,66.67,strong
+Canucks,201702,41,16.0,25.0,39.02,weak
+Wild,201602,41,27.0,14.0,65.85,strong
+Penguins,201403,2,0.0,2.0,0.0,weak
+Bruins,201003,13,10.0,3.0,76.92,strong
+Red Wings,201003,5,4.0,1.0,80.0,strong
+Golden Knights,201902,37,22.0,15.0,59.46,moderate
+Penguins,201902,35,23.0,12.0,65.71,strong
+Panthers,201902,35,17.0,18.0,48.57,weak
+Bruins,201402,41,24.0,17.0,58.54,moderate
+Red Wings,201402,41,22.0,19.0,53.66,moderate
+Coyotes,201202,24,14.0,10.0,58.33,moderate
+Flames,201302,41,19.0,22.0,46.34,weak
+Sharks,201202,24,17.0,7.0,70.83,strong
+Senators,201302,41,18.0,23.0,43.9,weak
+Predators,201202,24,11.0,13.0,45.83,weak
+Capitals,201002,41,25.0,16.0,60.98,strong
+Oilers,201002,41,13.0,28.0,31.71,weak
+Ducks,201002,41,26.0,15.0,63.41,strong
+Senators,200902,41,26.0,15.0,63.41,strong
+Flames,200902,41,20.0,21.0,48.78,weak
+Canucks,200802,41,24.0,17.0,58.54,moderate
+Oilers,200702,41,23.0,18.0,56.1,moderate
+Ducks,200702,41,28.0,13.0,68.29,strong
+Capitals,200702,41,23.0,18.0,56.1,moderate
+Avalanche,200002,41,28.0,8.0,68.29,strong
+Hurricanes,200002,41,23.0,15.0,56.1,moderate
+Sharks,201703,5,3.0,2.0,60.0,moderate
+Predators,201703,7,3.0,4.0,42.86,weak
+Jets,201903,2,0.0,2.0,0.0,weak
+Bruins,201803,13,7.0,6.0,53.85,moderate
+Blackhawks,201602,41,26.0,15.0,63.41,strong
+Sabres,201702,41,11.0,30.0,26.83,weak
+Canadiens,201602,41,24.0,17.0,58.54,moderate
+Stars,201702,41,26.0,15.0,63.41,strong
+Flyers,201602,41,25.0,16.0,60.98,strong
+Islanders,201602,41,22.0,19.0,53.66,moderate
+Blue Jackets,201702,41,26.0,15.0,63.41,strong
+Maple Leafs,201602,41,21.0,20.0,51.22,moderate
+Rangers,201702,41,21.0,20.0,51.22,moderate
+Lightning,201602,41,23.0,18.0,56.1,moderate
+Blues,201502,41,24.0,17.0,58.54,moderate
+Blues,201603,5,3.0,2.0,60.0,moderate
+Blues,201503,10,4.0,6.0,40.0,weak
+Flyers,201103,6,3.0,3.0,50.0,weak
+Senators,201203,4,3.0,1.0,75.0,strong
+Blackhawks,201103,3,0.0,3.0,0.0,weak
+Kings,201902,34,19.0,15.0,55.88,moderate
+Jets,201402,41,23.0,18.0,56.1,moderate
+Ducks,201202,24,16.0,8.0,66.67,strong
+Capitals,201202,24,15.0,9.0,62.5,strong
+Oilers,201202,24,9.0,15.0,37.5,weak
+Flames,201102,41,23.0,18.0,56.1,moderate
+Predators,201002,41,24.0,17.0,58.54,moderate
+Senators,201102,41,20.0,21.0,48.78,weak
+Coyotes,201002,41,21.0,20.0,51.22,moderate
+Sharks,201002,41,25.0,16.0,60.98,strong
+Rangers,200802,41,26.0,15.0,63.41,strong
+Sabres,200802,41,23.0,18.0,56.1,moderate
+Stars,200802,41,20.0,21.0,48.78,weak
+Blue Jackets,200802,41,25.0,16.0,60.98,strong
+Predators,200702,41,23.0,18.0,56.1,moderate
+Coyotes,200702,41,17.0,24.0,41.46,weak
+Sharks,200702,41,22.0,19.0,53.66,moderate
+Flames,200602,41,30.0,11.0,73.17,strong
+Senators,200602,41,25.0,16.0,60.98,strong
+Red Wings,200202,41,28.0,8.0,68.29,strong
+Bruins,200202,41,23.0,13.0,56.1,moderate
+Thrashers,200202,41,15.0,22.0,36.59,weak
+Senators,200302,41,23.0,13.0,56.1,moderate
+Flames,200302,41,21.0,15.0,51.22,moderate
+Flames,200502,41,30.0,11.0,73.17,strong
+Senators,200502,41,29.0,12.0,70.73,strong
+Devils,200002,41,24.0,11.0,58.54,moderate
+Blues,200102,41,27.0,13.0,65.85,strong
+Ducks,201703,3,0.0,2.0,0.0,weak
+Capitals,201703,13,6.0,5.0,46.15,weak
+Bruins,201903,7,2.0,5.0,28.57,weak
+Blues,201802,41,24.0,17.0,58.54,moderate
+Jets,201803,3,0.0,3.0,0.0,weak
+Ducks,201502,41,25.0,16.0,60.98,strong
+Oilers,201502,41,19.0,22.0,46.34,weak
+Penguins,201602,41,31.0,10.0,75.61,strong
+Capitals,201502,41,29.0,12.0,70.73,strong
+Panthers,201602,41,19.0,22.0,46.34,weak
+Ducks,201603,11,5.0,4.0,45.45,weak
+Capitals,201503,6,4.0,2.0,66.67,strong
+Wild,201403,5,2.0,3.0,40.0,weak
+Capitals,201603,8,3.0,4.0,37.5,weak
+Oilers,201603,6,3.0,3.0,50.0,weak
+Ducks,201503,4,1.0,3.0,25.0,weak
+Panthers,201103,4,2.0,2.0,50.0,weak
+Penguins,201103,3,1.0,2.0,33.33,weak
+Canucks,201203,2,0.0,2.0,0.0,weak
+Wild,201902,35,19.0,16.0,54.29,moderate
+Hurricanes,201402,41,18.0,23.0,43.9,weak
+Avalanche,201402,41,23.0,18.0,56.1,moderate
+Blue Jackets,201302,41,22.0,19.0,53.66,moderate
+Sabres,201302,41,13.0,28.0,31.71,weak
+Stars,201302,41,23.0,18.0,56.1,moderate
+Blues,201202,24,15.0,9.0,62.5,strong
+Rangers,201302,41,20.0,21.0,48.78,weak
+Canucks,201102,41,27.0,14.0,65.85,strong
+Blue Jackets,200902,41,20.0,21.0,48.78,weak
+Rangers,200902,41,18.0,23.0,43.9,weak
+Stars,200902,41,23.0,18.0,56.1,moderate
+Sabres,200902,41,25.0,16.0,60.98,strong
+Canucks,200602,41,26.0,15.0,63.41,strong
+Devils,200202,41,25.0,13.0,60.98,strong
+Canucks,200302,41,21.0,13.0,51.22,moderate
+Canucks,200502,41,25.0,16.0,60.98,strong
+Red Wings,200002,41,27.0,11.0,65.85,strong
+Thrashers,200002,41,10.0,25.0,24.39,weak
+Bruins,200002,41,21.0,15.0,51.22,moderate
+Ducks,200102,41,15.0,21.0,36.59,weak
+Oilers,200102,41,23.0,14.0,56.1,moderate
+Capitals,200102,41,21.0,14.0,51.22,moderate
+Capitals,201802,41,24.0,17.0,58.54,moderate
+Ducks,201802,41,19.0,22.0,46.34,weak
+Oilers,201802,41,18.0,23.0,43.9,weak
+Avalanche,201803,5,4.0,1.0,80.0,strong
+Hurricanes,201803,7,5.0,2.0,71.43,strong
+Jets,201602,41,22.0,19.0,53.66,moderate
+Canucks,201502,41,15.0,26.0,36.59,weak
+Ducks,201303,7,4.0,3.0,57.14,moderate
+Lightning,201003,8,5.0,3.0,62.5,strong
+Flyers,201003,6,2.0,4.0,33.33,weak
+Ducks,201203,4,2.0,2.0,50.0,weak
+Blackhawks,201003,3,2.0,1.0,66.67,strong
+Capitals,201203,4,3.0,1.0,75.0,strong
+Canadiens,201003,3,1.0,2.0,33.33,weak
+Devils,201902,34,13.0,21.0,38.24,weak
+Canadiens,201402,41,26.0,15.0,63.41,strong
+Lightning,201402,41,32.0,9.0,78.05,strong
+Blackhawks,201402,41,24.0,17.0,58.54,moderate
+Flyers,201402,41,23.0,18.0,56.1,moderate
+Maple Leafs,201402,41,22.0,19.0,53.66,moderate
+Islanders,201402,41,25.0,16.0,60.98,strong
+Predators,201302,41,19.0,22.0,46.34,weak
+Flames,201202,24,13.0,11.0,54.17,moderate
+Sharks,201302,41,29.0,12.0,70.73,strong
+Coyotes,201302,41,22.0,19.0,53.66,moderate
+Senators,201202,24,15.0,9.0,62.5,strong
+Ducks,201102,41,21.0,20.0,51.22,moderate
+Oilers,201102,41,18.0,23.0,43.9,weak
+Capitals,201102,41,26.0,15.0,63.41,strong
+Sharks,200902,41,27.0,14.0,65.85,strong
+Coyotes,200902,41,29.0,12.0,70.73,strong
+Predators,200902,41,24.0,17.0,58.54,moderate
+Ducks,200602,41,26.0,15.0,63.41,strong
+Oilers,200602,41,19.0,22.0,46.34,weak
+Capitals,200602,41,17.0,24.0,41.46,weak
+Wild,200202,41,25.0,13.0,60.98,strong
+Oilers,200302,41,22.0,15.0,53.66,moderate
+Capitals,200302,41,13.0,22.0,31.71,weak
+Ducks,200302,41,19.0,15.0,46.34,weak
+Oilers,200502,41,20.0,21.0,48.78,weak
+Ducks,200502,41,26.0,15.0,63.41,strong
+Capitals,200502,41,16.0,25.0,39.02,weak
+Kings,200002,41,20.0,13.0,48.78,weak
+Canucks,200102,41,23.0,13.0,56.1,moderate
+Wild,201903,2,0.0,2.0,0.0,weak
+Canucks,201802,41,20.0,21.0,48.78,weak
+Lightning,201803,2,0.0,2.0,0.0,weak
+Islanders,201803,4,2.0,2.0,50.0,weak
+Maple Leafs,201803,3,1.0,2.0,33.33,weak
+Red Wings,201602,41,17.0,24.0,41.46,weak
+Sabres,201502,41,16.0,25.0,39.02,weak
+Bruins,201602,41,23.0,18.0,56.1,moderate
+Stars,201502,41,28.0,13.0,68.29,strong
+Blue Jackets,201502,41,18.0,23.0,43.9,weak
+Blues,201702,41,24.0,17.0,58.54,moderate
+Rangers,201502,41,27.0,14.0,65.85,strong
+Rangers,201503,2,0.0,2.0,0.0,weak
+Stars,201503,7,3.0,4.0,42.86,weak
+Blue Jackets,201603,2,1.0,1.0,50.0,weak
+Rangers,201603,6,4.0,2.0,66.67,strong
+Sharks,201303,4,2.0,2.0,50.0,weak
+Red Wings,201103,2,0.0,2.0,0.0,weak
+Sharks,201203,5,5.0,0.0,100.0,strong
+Bruins,201103,4,1.0,3.0,25.0,weak
+Hurricanes,201902,33,19.0,14.0,57.58,moderate
+Avalanche,201902,33,18.0,15.0,54.55,moderate
+Wild,201402,41,22.0,19.0,53.66,moderate
+Ducks,201302,41,29.0,12.0,70.73,strong
+Oilers,201302,41,16.0,25.0,39.02,weak
+Capitals,201302,41,21.0,20.0,51.22,moderate
+Sharks,201102,41,26.0,15.0,63.41,strong
+Coyotes,201102,41,22.0,19.0,53.66,moderate
+Predators,201102,41,26.0,15.0,63.41,strong
+Flames,201002,41,23.0,18.0,56.1,moderate
+Senators,201002,41,16.0,25.0,39.02,weak
+Oilers,200902,41,18.0,23.0,43.9,weak
+Ducks,200902,41,25.0,16.0,60.98,strong
+Capitals,200902,41,30.0,11.0,73.17,strong
+Blues,200802,41,23.0,18.0,56.1,moderate
+Senators,200702,41,22.0,19.0,53.66,moderate
+Flames,200702,41,21.0,20.0,51.22,moderate
+Sharks,200602,41,25.0,16.0,60.98,strong
+Predators,200602,41,28.0,13.0,68.29,strong
+Coyotes,200602,41,18.0,23.0,43.9,weak
+Maple Leafs,200202,41,24.0,13.0,58.54,moderate
+Blackhawks,200202,41,17.0,17.0,41.46,weak
+Islanders,200202,41,18.0,18.0,43.9,weak
+Lightning,200202,41,22.0,12.0,53.66,moderate
+Canadiens,200202,41,16.0,20.0,39.02,weak
+Flyers,200202,41,21.0,12.0,51.22,moderate
+Sharks,200302,41,24.0,10.0,58.54,moderate
+Predators,200302,41,22.0,12.0,53.66,moderate
+Coyotes,200302,41,11.0,23.0,26.83,weak
+Coyotes,200502,41,19.0,22.0,46.34,weak
+Sharks,200502,41,25.0,16.0,60.98,strong
+Predators,200502,41,32.0,9.0,78.05,strong
+Penguins,200002,41,24.0,15.0,58.54,moderate
+Panthers,200002,41,12.0,22.0,29.27,weak
+Stars,200102,41,18.0,17.0,43.9,weak
+Blue Jackets,200102,41,14.0,22.0,34.15,weak
+Sabres,200102,41,20.0,16.0,48.78,weak
+Rangers,200102,41,19.0,20.0,46.34,weak
+Islanders,201903,10,6.0,4.0,60.0,moderate
+Maple Leafs,201903,3,1.0,2.0,33.33,weak
+Lightning,201903,14,8.0,6.0,57.14,moderate
+Canadiens,201903,5,2.0,3.0,40.0,weak
+Blackhawks,201903,4,3.0,1.0,75.0,strong
+Flyers,201903,8,4.0,4.0,50.0,weak
+Sabres,201802,41,21.0,20.0,51.22,moderate
+Rangers,201802,41,18.0,23.0,43.9,weak
+Stars,201802,41,24.0,17.0,58.54,moderate
+Blue Jackets,201802,41,22.0,19.0,53.66,moderate
+Jets,201702,41,32.0,9.0,78.05,strong
+Wild,201502,41,21.0,20.0,51.22,moderate
+Wild,201503,3,1.0,2.0,33.33,weak
+Capitals,201403,7,5.0,2.0,71.43,strong
+Wild,201603,3,0.0,3.0,0.0,weak
+Ducks,201403,9,7.0,2.0,77.78,strong
+Rangers,201003,2,1.0,1.0,50.0,weak
+Sabres,201003,3,1.0,2.0,33.33,weak
+Oilers,201902,34,17.0,17.0,50.0,weak
+Ducks,201902,36,16.0,20.0,44.44,weak
+Capitals,201902,33,18.0,15.0,54.55,moderate
+Blue Jackets,201402,41,19.0,22.0,46.34,weak
+Stars,201402,41,17.0,24.0,41.46,weak
+Sabres,201402,41,14.0,27.0,34.15,weak
+Rangers,201402,41,25.0,16.0,60.98,strong
+Avalanche,201302,41,26.0,15.0,63.41,strong
+Kings,201202,24,19.0,5.0,79.17,strong
+Hurricanes,201302,41,18.0,23.0,43.9,weak
+Devils,201102,41,24.0,17.0,58.54,moderate
+Penguins,201002,41,25.0,16.0,60.98,strong
+Panthers,201002,41,16.0,25.0,39.02,weak
+Avalanche,200902,41,24.0,17.0,58.54,moderate
+Hurricanes,200902,41,21.0,20.0,51.22,moderate
+Penguins,200702,41,26.0,15.0,63.41,strong
+Panthers,200702,41,18.0,23.0,43.9,weak
+Devils,200602,41,25.0,16.0,60.98,strong
+Canucks,200202,41,22.0,13.0,53.66,moderate
+Devils,200302,41,22.0,14.0,53.66,moderate
+Devils,200502,41,27.0,14.0,65.85,strong
+Flames,200002,41,12.0,20.0,29.27,weak
+Senators,200002,41,26.0,10.0,63.41,strong
+Wild,200102,41,14.0,19.0,34.15,weak
+Kings,201703,2,0.0,2.0,0.0,weak
+Canucks,201903,8,3.0,5.0,37.5,weak
+Wild,201802,41,16.0,25.0,39.02,weak
+Blue Jackets,201803,5,3.0,2.0,60.0,moderate
+Stars,201803,6,3.0,3.0,50.0,weak
+Penguins,201502,41,26.0,15.0,63.41,strong
+Ducks,201602,41,29.0,12.0,70.73,strong
+Capitals,201602,41,32.0,9.0,78.05,strong
+Devils,201702,41,23.0,18.0,56.1,moderate
+Panthers,201502,41,25.0,16.0,60.98,strong
+Oilers,201602,41,25.0,16.0,60.98,strong
+Flyers,201703,3,0.0,3.0,0.0,weak
+Maple Leafs,201703,3,2.0,1.0,66.67,strong
+Penguins,201503,13,9.0,4.0,69.23,strong
+Panthers,201503,3,1.0,2.0,33.33,weak
+Penguins,201603,14,10.0,3.0,71.43,strong
+Capitals,201103,6,3.0,3.0,50.0,weak
+Senators,201402,41,23.0,18.0,56.1,moderate
+Flames,201402,41,23.0,18.0,56.1,moderate
+Islanders,201202,24,10.0,14.0,41.67,weak
+Bruins,201302,41,31.0,10.0,75.61,strong
+Maple Leafs,201202,24,13.0,11.0,54.17,moderate
+Flyers,201202,24,15.0,9.0,62.5,strong
+Blackhawks,201202,24,18.0,6.0,75.0,strong
+Red Wings,201302,41,18.0,23.0,43.9,weak
+Canadiens,201202,24,14.0,10.0,58.33,moderate
+Lightning,201202,24,12.0,12.0,50.0,weak
+Jets,201102,41,23.0,18.0,56.1,moderate
+Wild,201002,41,19.0,22.0,46.34,weak
+Bruins,200902,41,18.0,23.0,43.9,weak
+Thrashers,200902,41,19.0,22.0,46.34,weak
+Red Wings,200902,41,25.0,16.0,60.98,strong
+Devils,200802,41,28.0,13.0,68.29,strong
+Wild,200702,41,25.0,16.0,60.98,strong
+Blue Jackets,200002,41,19.0,18.0,46.34,weak
+Stars,200002,41,26.0,10.0,63.41,strong
+Rangers,200002,41,17.0,21.0,41.46,weak
+Sabres,200002,41,26.0,12.0,63.41,strong
+Penguins,200102,41,16.0,21.0,39.02,weak
+Panthers,200102,41,11.0,27.0,26.83,weak
+Lightning,201703,10,6.0,4.0,60.0,moderate
+Penguins,201802,41,23.0,18.0,56.1,moderate
+Golden Knights,201802,41,24.0,17.0,58.54,moderate
+Panthers,201802,41,20.0,21.0,48.78,weak
+Flames,201803,3,1.0,2.0,33.33,weak
+Hurricanes,201502,41,19.0,22.0,46.34,weak
+Flames,201602,41,24.0,17.0,58.54,moderate
+Avalanche,201502,41,17.0,24.0,41.46,weak
+Senators,201602,41,22.0,19.0,53.66,moderate
+Kings,201702,41,23.0,18.0,56.1,moderate
+Blackhawks,201303,10,8.0,2.0,80.0,strong
+Rangers,201403,11,6.0,5.0,54.55,moderate
+Canadiens,201303,8,5.0,3.0,62.5,strong
+Flyers,201303,3,2.0,1.0,66.67,strong
+Lightning,201303,2,0.0,2.0,0.0,weak
+Blackhawks,201203,13,11.0,2.0,84.62,strong
+Canadiens,201203,3,1.0,2.0,33.33,weak
+Capitals,201003,5,3.0,2.0,60.0,moderate
+Ducks,201003,3,1.0,2.0,33.33,weak
+Islanders,201203,3,1.0,2.0,33.33,weak
+Maple Leafs,201203,3,1.0,2.0,33.33,weak
+Senators,201103,3,1.0,2.0,33.33,weak
+Rangers,201902,36,18.0,18.0,50.0,weak
+Stars,201902,34,19.0,15.0,55.88,moderate
+Blue Jackets,201902,36,20.0,16.0,55.56,moderate
+Sabres,201902,35,20.0,15.0,57.14,moderate
+Ducks,201402,41,26.0,15.0,63.41,strong
+Oilers,201402,41,15.0,26.0,36.59,weak
+Capitals,201402,41,23.0,18.0,56.1,moderate
+Wild,201302,41,26.0,15.0,63.41,strong
+Jets,201202,24,13.0,11.0,54.17,moderate
+Bruins,201002,41,22.0,19.0,53.66,moderate
+Lightning,201102,41,25.0,16.0,60.98,strong
+Canadiens,201102,41,16.0,25.0,39.02,weak
+Thrashers,201002,41,17.0,24.0,41.46,weak
+Maple Leafs,201102,41,18.0,23.0,43.9,weak
+Red Wings,201002,41,21.0,20.0,51.22,moderate
+Flyers,201102,41,22.0,19.0,53.66,moderate
+Islanders,201102,41,17.0,24.0,41.46,weak
+Blackhawks,201102,41,27.0,14.0,65.85,strong
+Wild,200902,41,25.0,16.0,60.98,strong
+Kings,200802,41,18.0,23.0,43.9,weak
+Bruins,200702,41,21.0,20.0,51.22,moderate
+Thrashers,200702,41,19.0,22.0,46.34,weak
+Red Wings,200702,41,29.0,12.0,70.73,strong
+Maple Leafs,200602,41,21.0,20.0,51.22,moderate
+Canadiens,200602,41,26.0,15.0,63.41,strong
+Flyers,200602,41,10.0,31.0,24.39,weak
+Blackhawks,200602,41,17.0,24.0,41.46,weak
+Lightning,200602,41,22.0,19.0,53.66,moderate
+Islanders,200602,41,22.0,19.0,53.66,moderate
+Predators,200202,41,18.0,18.0,43.9,weak
+Sharks,200202,41,17.0,19.0,41.46,weak
+Coyotes,200202,41,17.0,18.0,41.46,weak
+Canadiens,200302,41,23.0,14.0,56.1,moderate
+Maple Leafs,200302,41,22.0,16.0,53.66,moderate
+Lightning,200302,41,24.0,13.0,58.54,moderate
+Blackhawks,200302,41,13.0,22.0,31.71,weak
+Flyers,200302,41,24.0,14.0,58.54,moderate
+Islanders,200302,41,25.0,12.0,60.98,strong
+Maple Leafs,200502,41,26.0,15.0,63.41,strong
+Islanders,200502,41,20.0,21.0,48.78,weak
+Flyers,200502,41,22.0,19.0,53.66,moderate
+Blackhawks,200502,41,16.0,25.0,39.02,weak
+Canadiens,200502,41,24.0,17.0,58.54,moderate
+Lightning,200502,41,25.0,16.0,60.98,strong
+Hurricanes,200102,41,15.0,15.0,36.59,weak
+Avalanche,200102,41,24.0,13.0,58.54,moderate
+Jets,201703,10,5.0,4.0,50.0,weak
+Predators,201903,2,1.0,1.0,50.0,weak
+Coyotes,201903,4,3.0,1.0,75.0,strong
+Hurricanes,201802,41,24.0,17.0,58.54,moderate
+Avalanche,201802,41,21.0,20.0,51.22,moderate
+Capitals,201803,4,3.0,1.0,75.0,strong
+Canadiens,201702,41,18.0,23.0,43.9,weak
+Islanders,201702,41,19.0,22.0,46.34,weak
+Maple Leafs,201702,41,29.0,12.0,70.73,strong
+Flyers,201702,41,22.0,19.0,53.66,moderate
+Bruins,201502,41,17.0,24.0,41.46,weak
+Blackhawks,201702,41,18.0,23.0,43.9,weak
+Blue Jackets,201602,41,28.0,13.0,68.29,strong
+Stars,201602,41,22.0,19.0,53.66,moderate
+Red Wings,201502,41,22.0,19.0,53.66,moderate
+Rangers,201602,41,21.0,20.0,51.22,moderate
+Sabres,201602,41,20.0,21.0,48.78,weak
+Lightning,201702,41,29.0,12.0,70.73,strong
+Devils,201703,2,1.0,1.0,50.0,weak
+Senators,201403,3,1.0,2.0,33.33,weak
+Kings,201303,12,8.0,4.0,66.67,strong
+Red Wings,201503,2,1.0,1.0,50.0,weak
+Flames,201403,5,4.0,1.0,80.0,strong
+Bruins,201603,3,0.0,3.0,0.0,weak
+Kings,201203,9,8.0,1.0,88.89,strong
+Rangers,201103,11,6.0,5.0,54.55,moderate
+Senators,201902,37,18.0,19.0,48.65,weak
+Flames,201902,33,16.0,17.0,48.48,weak
+Penguins,201302,41,28.0,13.0,68.29,strong
+Devils,201202,24,13.0,11.0,54.17,moderate
+Panthers,201302,41,16.0,25.0,39.02,weak
+Kings,201102,41,22.0,19.0,53.66,moderate
+Hurricanes,201002,41,22.0,19.0,53.66,moderate
+Avalanche,201002,41,16.0,25.0,39.02,weak
+Panthers,200902,41,16.0,25.0,39.02,weak
+Penguins,200902,41,25.0,16.0,60.98,strong
+Flyers,200802,41,24.0,17.0,58.54,moderate
+Blackhawks,200802,41,24.0,17.0,58.54,moderate
+Canadiens,200802,41,24.0,17.0,58.54,moderate
+Maple Leafs,200802,41,16.0,25.0,39.02,weak
+Lightning,200802,41,12.0,29.0,29.27,weak
+Islanders,200802,41,17.0,24.0,41.46,weak
+Avalanche,200702,41,27.0,14.0,65.85,strong
+Hurricanes,200702,41,24.0,17.0,58.54,moderate
+Kings,200602,41,16.0,25.0,39.02,weak
+Blues,200202,41,23.0,14.0,56.1,moderate
+Kings,200302,41,15.0,17.0,36.59,weak
+Kings,200502,41,26.0,15.0,63.41,strong
+Ducks,200002,41,15.0,22.0,36.59,weak
+Capitals,200002,41,24.0,11.0,58.54,moderate
+Oilers,200002,41,23.0,11.0,56.1,moderate
+Bruins,200102,41,23.0,16.0,56.1,moderate
+Red Wings,200102,41,28.0,8.0,68.29,strong
+Thrashers,200102,41,11.0,21.0,26.83,weak
+Blues,201903,5,0.0,5.0,0.0,weak
+Red Wings,201802,41,17.0,24.0,41.46,weak
+Bruins,201802,41,29.0,12.0,70.73,strong
+Ducks,201702,41,26.0,15.0,63.41,strong
+Devils,201602,41,16.0,25.0,39.02,weak
+Capitals,201702,41,28.0,13.0,68.29,strong
+Oilers,201702,41,19.0,22.0,46.34,weak
+Jets,201403,2,0.0,2.0,0.0,weak
+Devils,201103,11,7.0,4.0,63.64,strong
+Kings,201003,3,0.0,3.0,0.0,weak
+Jets,201902,37,20.0,17.0,54.05,moderate
+Kings,201402,41,25.0,16.0,60.98,strong
+Sabres,201202,24,11.0,13.0,45.83,weak
+Blues,201302,41,28.0,13.0,68.29,strong
+Blue Jackets,201202,24,14.0,10.0,58.33,moderate
+Stars,201202,24,11.0,13.0,45.83,weak
+Rangers,201202,24,16.0,8.0,66.67,strong
+Canucks,201002,41,27.0,14.0,65.85,strong
+Blues,200902,41,18.0,23.0,43.9,weak
+Capitals,200802,41,29.0,12.0,70.73,strong
+Ducks,200802,41,20.0,21.0,48.78,weak
+Oilers,200802,41,18.0,23.0,43.9,weak
+Canucks,200702,41,21.0,20.0,51.22,moderate
+Penguins,200202,41,15.0,24.0,36.59,weak
+Panthers,200202,41,8.0,26.0,19.51,weak
+Islanders,200002,41,12.0,28.0,29.27,weak
+Maple Leafs,200002,41,19.0,15.0,46.34,weak
+Canadiens,200002,41,15.0,22.0,36.59,weak
+Lightning,200002,41,17.0,21.0,41.46,weak
+Flyers,200002,41,26.0,11.0,63.41,strong
+Blackhawks,200002,41,14.0,23.0,34.15,weak
+Blue Jackets,201703,3,0.0,3.0,0.0,weak
+Penguins,201903,2,1.0,1.0,50.0,weak
+Golden Knights,201903,11,7.0,4.0,63.64,strong
+Panthers,201903,2,1.0,1.0,50.0,weak
+Kings,201602,41,23.0,18.0,56.1,moderate
+Predators,201502,41,23.0,18.0,56.1,moderate
+Sharks,201502,41,18.0,23.0,43.9,weak
+Flames,201702,41,17.0,24.0,41.46,weak
+Coyotes,201502,41,22.0,19.0,53.66,moderate
+Senators,201702,41,16.0,25.0,39.02,weak
+Lightning,201403,13,6.0,7.0,46.15,weak
+Blackhawks,201403,11,9.0,2.0,81.82,strong
+Sharks,201503,12,8.0,4.0,66.67,strong
+Canadiens,201403,6,3.0,3.0,50.0,weak
+Stars,201303,3,2.0,1.0,66.67,strong
+Predators,201603,11,9.0,2.0,81.82,strong
+Islanders,201403,3,2.0,1.0,66.67,strong
+Rangers,201303,12,7.0,5.0,58.33,moderate
+Predators,201503,6,4.0,2.0,66.67,strong
+Sharks,201603,3,1.0,2.0,33.33,weak
+Blue Jackets,201303,3,1.0,2.0,33.33,weak
+Kings,201103,9,6.0,3.0,66.67,strong
+Rangers,201203,5,4.0,1.0,80.0,strong
+Maple Leafs,201902,34,18.0,16.0,52.94,moderate
+Lightning,201902,34,22.0,12.0,64.71,strong
+Flyers,201902,35,25.0,10.0,71.43,strong
+Islanders,201902,35,20.0,15.0,57.14,moderate
+Canadiens,201902,37,14.0,23.0,37.84,weak
+Blackhawks,201902,34,16.0,18.0,47.06,weak
+Devils,201402,41,19.0,22.0,46.34,weak
+Canucks,201302,41,20.0,21.0,48.78,weak
+Blues,201002,41,23.0,18.0,56.1,moderate
+Stars,201102,41,22.0,19.0,53.66,moderate
+Blue Jackets,201102,41,17.0,24.0,41.46,weak
+Sabres,201102,41,21.0,20.0,51.22,moderate
+Rangers,201102,41,27.0,14.0,65.85,strong
+Canucks,200902,41,30.0,11.0,73.17,strong
+Flames,200802,41,27.0,14.0,65.85,strong
+Senators,200802,41,22.0,19.0,53.66,moderate
+Blues,200702,41,20.0,21.0,48.78,weak
+Stars,200602,41,28.0,13.0,68.29,strong
+Rangers,200602,41,21.0,20.0,51.22,moderate
+Sabres,200602,41,28.0,13.0,68.29,strong
+Blue Jackets,200602,41,18.0,23.0,43.9,weak
+Avalanche,200202,41,21.0,12.0,51.22,moderate
+Hurricanes,200202,41,12.0,20.0,29.27,weak
+Sabres,200302,41,21.0,16.0,51.22,moderate
+Blue Jackets,200302,41,17.0,20.0,41.46,weak
+Stars,200302,41,26.0,7.0,63.41,strong
+Rangers,200302,41,13.0,25.0,31.71,weak
+Rangers,200502,41,25.0,16.0,60.98,strong
+Stars,200502,41,28.0,13.0,68.29,strong
+Blue Jackets,200502,41,23.0,18.0,56.1,moderate
+Sabres,200502,41,27.0,14.0,65.85,strong
+Coyotes,200102,41,27.0,11.0,65.85,strong
+Sharks,200102,41,25.0,13.0,60.98,strong
+Predators,200102,41,17.0,16.0,41.46,weak
+Hurricanes,201903,4,2.0,2.0,50.0,weak
+Avalanche,201903,9,5.0,4.0,55.56,moderate
+Sharks,201802,41,25.0,16.0,60.98,strong
+Coyotes,201802,41,20.0,21.0,48.78,weak
+Predators,201802,41,25.0,16.0,60.98,strong
+Kings,201502,41,26.0,15.0,63.41,strong
+Avalanche,201702,41,28.0,13.0,68.29,strong
+Coyotes,201602,41,18.0,23.0,43.9,weak
+Hurricanes,201702,41,19.0,22.0,46.34,weak
+Sharks,201602,41,26.0,15.0,63.41,strong
+Predators,201602,41,24.0,17.0,58.54,moderate
+Wild,201703,2,1.0,1.0,50.0,weak
+Kings,201503,3,0.0,3.0,0.0,weak
+Blues,201403,3,1.0,2.0,33.33,weak
+Bruins,201303,7,4.0,3.0,57.14,moderate
+Red Wings,201303,2,0.0,2.0,0.0,weak
+Bruins,201203,12,8.0,4.0,66.67,strong
+Red Wings,201203,6,4.0,2.0,66.67,strong
+Sharks,201103,2,0.0,2.0,0.0,weak
+Predators,201103,5,3.0,2.0,60.0,moderate
+Coyotes,201103,9,4.0,5.0,44.44,weak
+Blues,201902,35,23.0,12.0,65.71,strong
+Wild,201202,24,14.0,10.0,58.33,moderate
+Jets,201302,41,18.0,23.0,43.9,weak
+Blackhawks,201002,41,24.0,17.0,58.54,moderate
+Maple Leafs,201002,41,18.0,23.0,43.9,weak
+Flyers,201002,41,22.0,19.0,53.66,moderate
+Canadiens,201002,41,24.0,17.0,58.54,moderate
+Lightning,201002,41,25.0,16.0,60.98,strong
+Red Wings,201102,41,31.0,10.0,75.61,strong
+Islanders,201002,41,17.0,24.0,41.46,weak
+Bruins,201102,41,24.0,17.0,58.54,moderate
+Avalanche,200802,41,18.0,23.0,43.9,weak
+Hurricanes,200802,41,26.0,15.0,63.41,strong
+Canadiens,200702,41,22.0,19.0,53.66,moderate
+Maple Leafs,200702,41,18.0,23.0,43.9,weak
+Lightning,200702,41,20.0,21.0,48.78,weak
+Blackhawks,200702,41,23.0,18.0,56.1,moderate
+Islanders,200702,41,18.0,23.0,43.9,weak
+Flyers,200702,41,21.0,20.0,51.22,moderate
+Thrashers,200602,41,23.0,18.0,56.1,moderate
+Bruins,200602,41,18.0,23.0,43.9,weak
+Red Wings,200602,41,29.0,12.0,70.73,strong
+Flames,200202,41,14.0,17.0,34.15,weak
+Senators,200202,41,28.0,10.0,68.29,strong
+Bruins,200302,41,18.0,14.0,43.9,weak
+Thrashers,200302,41,18.0,19.0,43.9,weak
+Red Wings,200302,41,30.0,7.0,73.17,strong
+Red Wings,200502,41,27.0,14.0,65.85,strong
+Thrashers,200502,41,24.0,17.0,58.54,moderate
+Bruins,200502,41,16.0,25.0,39.02,weak
+Canucks,200002,41,21.0,15.0,51.22,moderate
+Kings,200102,41,22.0,13.0,53.66,moderate
+Flames,201903,5,2.0,3.0,40.0,weak
+Kings,201802,41,17.0,24.0,41.46,weak
+Devils,201502,41,19.0,22.0,46.34,weak
+Panthers,201702,41,27.0,14.0,65.85,strong
+Penguins,201702,41,30.0,11.0,73.17,strong
+Golden Knights,201702,41,29.0,12.0,70.73,strong
+Bruins,201703,6,3.0,3.0,50.0,weak
+Wild,201303,6,5.0,1.0,83.33,strong
+Canucks,201403,3,2.0,1.0,66.67,strong
+Sharks,201003,9,5.0,4.0,55.56,moderate
+Predators,201003,6,2.0,4.0,33.33,weak
+Wild,201203,2,1.0,1.0,50.0,weak
+Coyotes,201003,2,0.0,2.0,0.0,weak
+Canucks,201902,35,22.0,13.0,62.86,strong
+Coyotes,201402,41,11.0,30.0,26.83,weak
+Sharks,201402,41,19.0,22.0,46.34,weak
+Predators,201402,41,28.0,13.0,68.29,strong
+Flyers,201302,41,24.0,17.0,58.54,moderate
+Bruins,201202,24,16.0,8.0,66.67,strong
+Islanders,201302,41,13.0,28.0,31.71,weak
+Lightning,201302,41,25.0,16.0,60.98,strong
+Red Wings,201202,24,13.0,11.0,54.17,moderate
+Maple Leafs,201302,41,24.0,17.0,58.54,moderate
+Blackhawks,201302,41,27.0,14.0,65.85,strong
+Canadiens,201302,41,23.0,18.0,56.1,moderate
+Wild,201102,41,20.0,21.0,48.78,weak
+Canadiens,200902,41,20.0,21.0,48.78,weak
+Maple Leafs,200902,41,18.0,23.0,43.9,weak
+Islanders,200902,41,23.0,18.0,56.1,moderate
+Flyers,200902,41,24.0,17.0,58.54,moderate
+Lightning,200902,41,21.0,20.0,51.22,moderate
+Blackhawks,200902,41,29.0,12.0,70.73,strong
+Panthers,200802,41,22.0,19.0,53.66,moderate
+Penguins,200802,41,25.0,16.0,60.98,strong
+Wild,200602,41,29.0,12.0,70.73,strong
+Oilers,200202,41,20.0,16.0,48.78,weak
+Capitals,200202,41,24.0,15.0,58.54,moderate
+Ducks,200202,41,22.0,12.0,53.66,moderate
+Wild,200302,41,19.0,15.0,46.34,weak
+Wild,200502,41,23.0,18.0,56.1,moderate
+Blues,200002,41,28.0,8.0,68.29,strong
+Devils,200102,41,22.0,15.0,53.66,moderate
+Oilers,201903,2,1.0,1.0,50.0,weak
+Capitals,201903,4,1.0,3.0,25.0,weak
+Devils,201802,41,20.0,21.0,48.78,weak
+Predators,201803,3,1.0,2.0,33.33,weak
+Sharks,201803,11,7.0,4.0,63.64,strong
+,201804,2,0.0,2.0,0.0,weak
+Lightning,201502,41,25.0,16.0,60.98,strong
+Flyers,201502,41,23.0,18.0,56.1,moderate
+Islanders,201502,41,25.0,16.0,60.98,strong
+Bruins,201702,41,28.0,13.0,68.29,strong
+Red Wings,201702,41,16.0,25.0,39.02,weak
+Blues,201602,41,24.0,17.0,58.54,moderate
+Maple Leafs,201502,41,14.0,27.0,34.15,weak
+Blackhawks,201502,41,26.0,15.0,63.41,strong
+Canadiens,201502,41,22.0,19.0,53.66,moderate
+Penguins,201703,6,2.0,4.0,33.33,weak
+Flyers,201503,3,1.0,2.0,33.33,weak
+Avalanche,201303,4,3.0,1.0,75.0,strong
+Islanders,201503,5,2.0,3.0,40.0,weak
+Blackhawks,201503,3,1.0,2.0,33.33,weak
+Maple Leafs,201603,3,1.0,2.0,33.33,weak
+Lightning,201503,9,6.0,3.0,66.67,strong
+Predators,201403,3,2.0,1.0,66.67,strong
+Blackhawks,201603,3,0.0,2.0,0.0,weak
+Canadiens,201603,3,1.0,2.0,33.33,weak
+Canucks,201003,14,10.0,4.0,71.43,strong
+Blues,201103,5,2.0,3.0,40.0,weak
+Predators,201902,35,17.0,18.0,48.57,weak
+Sharks,201902,36,17.0,19.0,47.22,weak
+Coyotes,201902,33,17.0,16.0,51.52,moderate
+Canucks,201402,41,24.0,17.0,58.54,moderate
+Devils,201302,41,21.0,20.0,51.22,moderate
+Panthers,201202,24,8.0,16.0,33.33,weak
+Penguins,201202,24,18.0,6.0,75.0,strong
+Hurricanes,201102,41,20.0,21.0,48.78,weak
+Kings,201002,41,25.0,16.0,60.98,strong
+Avalanche,201102,41,22.0,19.0,53.66,moderate
+Devils,200902,41,27.0,14.0,65.85,strong
+Red Wings,200802,41,27.0,14.0,65.85,strong
+Thrashers,200802,41,18.0,23.0,43.9,weak
+Bruins,200802,41,29.0,12.0,70.73,strong
+Kings,200702,41,17.0,24.0,41.46,weak
+Hurricanes,200602,41,21.0,20.0,51.22,moderate
+Avalanche,200602,41,22.0,19.0,53.66,moderate
+Rangers,200202,41,17.0,20.0,41.46,weak
+Sabres,200202,41,18.0,18.0,43.9,weak
+Blue Jackets,200202,41,20.0,16.0,48.78,weak
+Stars,200202,41,28.0,7.0,68.29,strong
+Hurricanes,200302,41,13.0,20.0,31.71,weak
+Avalanche,200302,41,19.0,16.0,46.34,weak
+Avalanche,200502,41,25.0,16.0,60.98,strong
+Hurricanes,200502,41,31.0,10.0,75.61,strong
+Flyers,200102,41,20.0,16.0,48.78,weak
+Canadiens,200102,41,21.0,14.0,51.22,moderate
+Lightning,200102,41,16.0,20.0,39.02,weak
+Maple Leafs,200102,41,24.0,11.0,58.54,moderate
+Islanders,200102,41,21.0,15.0,51.22,moderate
+Blackhawks,200102,41,28.0,8.0,68.29,strong
+Golden Knights,201703,14,7.0,3.0,50.0,weak
+Rangers,201903,1,0.0,1.0,0.0,weak
+Stars,201903,12,5.0,7.0,41.67,weak
+Blue Jackets,201903,4,1.0,3.0,25.0,weak
+Maple Leafs,201802,41,23.0,18.0,56.1,moderate
+Lightning,201802,41,32.0,9.0,78.05,strong
+Islanders,201802,41,24.0,17.0,58.54,moderate
+Blackhawks,201802,41,19.0,22.0,46.34,weak
+Flyers,201802,41,19.0,22.0,46.34,weak
+Canadiens,201802,41,25.0,16.0,60.98,strong
+Jets,201502,41,18.0,23.0,43.9,weak
+Wild,201702,41,27.0,14.0,65.85,strong
+Canucks,201602,41,18.0,23.0,43.9,weak
+Avalanche,201703,3,1.0,2.0,33.33,weak
+Penguins,201303,7,3.0,4.0,42.86,weak
+Penguins,201203,8,5.0,3.0,62.5,strong
+Canucks,201103,3,0.0,3.0,0.0,weak
+Blues,201402,41,27.0,14.0,65.85,strong
+Kings,201302,41,23.0,18.0,56.1,moderate
+Hurricanes,201202,24,9.0,15.0,37.5,weak
+Avalanche,201202,24,12.0,12.0,50.0,weak
+Devils,201002,41,22.0,19.0,53.66,moderate
+Panthers,201102,41,21.0,20.0,51.22,moderate
+Penguins,201102,41,29.0,12.0,70.73,strong
+Kings,200902,41,22.0,19.0,53.66,moderate
+Wild,200802,41,23.0,18.0,56.1,moderate
+Devils,200702,41,25.0,16.0,60.98,strong
+Penguins,200602,41,26.0,15.0,63.41,strong
+Panthers,200602,41,23.0,18.0,56.1,moderate
+Penguins,200302,41,13.0,22.0,31.71,weak
+Panthers,200302,41,16.0,18.0,39.02,weak
+Penguins,200502,41,12.0,29.0,29.27,weak
+Panthers,200502,41,25.0,16.0,60.98,strong
+Sharks,200002,41,22.0,15.0,53.66,moderate
+Predators,200002,41,16.0,18.0,39.02,weak
+Coyotes,200002,41,21.0,13.0,51.22,moderate
+Jets,201802,41,25.0,16.0,60.98,strong
+Blues,201803,13,6.0,7.0,46.15,weak
